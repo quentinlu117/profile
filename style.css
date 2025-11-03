@@ -108,7 +108,7 @@ h1, h2, h3 {
   height: auto;
   max-width: 320px;
   min-width: 280px;
-  background-image: url(images/quentin.jpg);
+  background-image: url('images/quentin.JPG');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
